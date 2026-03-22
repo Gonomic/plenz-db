@@ -1,0 +1,8 @@
+exports/
+backups/
+*.sql.tmp
+
+# Geheimen — NOOIT naar remote pushen
+.env*
+# Maar .example-templates mogen wel bij de repo
+!.env*.example
